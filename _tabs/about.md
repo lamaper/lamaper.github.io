@@ -32,7 +32,8 @@ order: 4
 |2026年5月|第九届中国高校智能机器人创意大赛—软件系统安全赛 决赛|三等奖|
 |2026年4月|第三届“长城杯”网数智安全大赛（防护赛）决赛|三等奖|
 |2026年4月|第九届中国高校智能机器人创意大赛—软件系统安全赛 华北赛区区域赛|一等奖|
-|2026年3月|第十九届全国大学生信息安全竞赛（创新实践能力赛）暨第三届“长城杯”网数智安全大赛（防护赛） 半决赛|一等奖|
+|2026年3月|第十九届全国大学生信息安全竞赛（创新实践能力赛）||
+||暨第三届“长城杯”网数智安全大赛（防护赛） 半决赛|一等奖|
 |2026年2月|阿里CTF 2026|第16名|
 |2025年11月|第九届“强网杯”全国网络安全挑战赛-行业领域专项赛-车联网安全|第13名|
 |2025年10月|第九届“强网杯”全国网络安全挑战赛-线上赛|强网先锋|
@@ -52,36 +53,51 @@ order: 4
 **Coding Languages**
 
 ![](https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF)
+
 ![](https://img.shields.io/badge/c-A8B9CC?style=for-the-badge&logo=c&logoColor=FFFFFF)
+
 ![](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=FFFFFF)
+
 ![](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
 
 **Security & CTF Tools**
 
 ![](https://img.shields.io/badge/burpsuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=FFFFFF)
+
 ![](https://img.shields.io/badge/metasploit-2C2D72?style=for-the-badge&logo=metasploit&logoColor=FFFFFF)
+
 ![](https://img.shields.io/badge/ida%20pro-3C3C3C?style=for-the-badge&logo=hexray&logoColor=FFFFFF) 
 
 **Development Tools & IDEs**
 
 ![](https://img.shields.io/badge/visual%20studio%20code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/clion-000000?style=for-the-badge&logo=clion&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/vim-019733?style=for-the-badge&logo=vim&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/cmake-064F8C?style=for-the-badge&logo=cmake&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/markdown-000000?style=for-the-badge&logo=markdown&logoColor=ffffff)
 
 **Frameworks & Libraries**
 
 ![](https://img.shields.io/badge/qt-41CD52?style=for-the-badge&logo=qt&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/stm32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=ffffff)
 
 **Operating Systems**
 
 ![](https://img.shields.io/badge/ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000)
+
 ![](https://img.shields.io/badge/windows11-0078D4?style=for-the-badge&logo=windows11&logoColor=ffffff)
+
 ![](https://img.shields.io/badge/kali%20linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=ffffff)
 
 **Misc**
