@@ -8,6 +8,7 @@ tags: [ctf, web, python, flask, jinja2, SSTI]
 math: true
 mermaid: true
 toc: true
+render_with_liquid: false
 ---
 
 # Alpha Layers WP

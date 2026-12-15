@@ -8,7 +8,7 @@ tags: [ctf, python, SSRF, deserialize]
 math: true
 mermaid: true
 toc: true
-render_with_liquid: true
+render_with_liquid: false
 image:
   path: https://infoseciitr.in/logo.png
 ---
