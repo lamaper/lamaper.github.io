@@ -27,6 +27,7 @@ function verifyUrl(url) {
 
 self.addEventListener('install', (event) => {
   if (purge) {
+    self.skipWaiting();
     return;
   }
 

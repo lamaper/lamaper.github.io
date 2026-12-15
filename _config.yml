@@ -16,7 +16,7 @@ timezone: Asia/Shanghai
 
 title: lamaper # the main title
 
-tagline: System & Firmware / AI4Sec / Sec4AI # it will display as the subtitle
+tagline: System / AI4Sec / Sec4AI # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Undergraduate student in Cyberspace Security at Beijing Institute of Technology
@@ -140,7 +140,7 @@ assets:
 pwa:
   enabled: true # The option for PWA feature (installable)
   cache:
-    enabled: true # The option for PWA offline cache
+    enabled: false # The option for PWA offline cache
     # Paths defined here will be excluded from the PWA cache.
     # Usually its value is the `baseurl` of another website that
     # shares the same domain name as the current website.
